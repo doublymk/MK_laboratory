@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Wi-Fi | 무선 인터넷 연결</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <main class="page">
+    <header class="header">
+      <div class="logo">
+        <span class="wifi-icon">📶</span>
+        <span>Free <strong>Wi-Fi</strong></span>
+      </div>
+      <div style="display:flex;align-items:center;gap:16px">
+        <a href="analysis.html" style="font-size:13px;color:#94a3b8">공공 와이파이 분석</a>
+        <span class="status online" id="status-badge">● 연결 가능</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>무선 인터넷에<br>연결하세요</h1>
+      <p>아래 네트워크 정보를 사용하거나 QR 코드를 스캔해 바로 접속할 수 있습니다.</p>
+    </section>
+
+    <section class="card network-card">
+      <h2>네트워크 정보</h2>
+      <div class="info-row">
+        <span class="label">네트워크 이름</span>
+        <div class="value-wrap">
+          <strong id="ssid">Guest_WiFi_5G</strong>
+          <button class="btn-copy" onclick="copyText('ssid')">복사</button>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="label">비밀번호</span>
+        <div class="value-wrap">
+          <strong id="password" class="mono">welcome2026!</strong>
+          <button class="btn-copy" onclick="copyText('password')">복사</button>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="label">보안</span>
+        <strong>WPA2</strong>
+      </div>
+      <p id="copy-toast" class="toast hidden">클립보드에 복사되었습니다</p>
+    </section>
+
+    <section class="card qr-card">
+      <h2>QR 코드로 연결</h2>
+      <div class="qr-wrap">
+        <img id="qr-img" src="" alt="Wi-Fi QR 코드" width="200" height="200" />
+      </div>
+      <p class="qr-hint">카메라 앱으로 QR 코드를 스캔하면 자동으로 Wi-Fi에 연결됩니다.</p>
+    </section>
+
+    <section class="card steps-card">
+      <h2>연결 방법</h2>
+      <div class="tabs" id="tabs"></div>
+      <div class="steps" id="steps"></div>
+    </section>
+
+    <section class="card faq-card">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq-list" id="faq-list"></div>
+    </section>
+
+    <footer class="footer">
+      <p>문의: IT 지원팀 · 내선 1234 · support@company.com</p>
+      <p class="sub">게스트 Wi-Fi · 최대 24시간 사용 · 50Mbps</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
